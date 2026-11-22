@@ -1,0 +1,33 @@
+{
+  "nombre": "Matteo di Giovanni",
+  "nacionalidad": "Italian",
+  "disciplina": "pintura",
+  "siglo": "siglo XV",
+  "corriente": "Sienese School",
+  "periodo": "1452-1495",
+  "biografia": "Matteo di Giovanni (c. 1430–1495) was a master of the Sienese School who brought together the best of Siena's artistic traditions with fresh influences from Florence and beyond. Born in Borgo Sansepolcro but adopted by Siena as his own, he built a thriving career that began with coloring sculptures and evolved into creating some of the Renaissance's most striking altarpieces, including three for the prestigious Pienza Cathedral. His style matured beautifully over time, blending the refined elegance of Sienese painting with dynamic composition and naturalistic landscapes, as seen in his masterpiece, the haunting Massacre of the Innocents. Through strategic marriages and shrewd business partnerships, Matteo secured both financial stability and artistic respect, becoming one of Siena's most celebrated painters during this transformative period.",
+  "imagenes": [
+    {
+      "titulo_obra": "The Massacre of the Innocents",
+      "url_imagen": "https://images.metmuseum.org/CRDImages/dp/original/DP820607.jpg",
+      "url_fuente": "https://www.metmuseum.org/art/collection/search/341108",
+      "fuente": "The Met Open Access",
+      "creditos": "Dominio público — The Metropolitan Museum of Art"
+    },
+    {
+      "titulo_obra": "Judith grasping the head of Holofernes by the hair and looking to the left, an old woman at right",
+      "url_imagen": "https://images.metmuseum.org/CRDImages/dp/original/DP837925.jpg",
+      "url_fuente": "https://www.metmuseum.org/art/collection/search/397008",
+      "fuente": "The Met Open Access",
+      "creditos": "Dominio público — The Metropolitan Museum of Art"
+    },
+    {
+      "titulo_obra": "Mystical-crucifixion-1450г.matteo di giovanni.jpg",
+      "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Mystical-crucifixion-1450%D0%B3.matteo_di_giovanni.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "url_fuente": "https://commons.wikimedia.org/wiki/File:Mystical-crucifixion-1450г.matteo_di_giovanni.jpg",
+      "fuente": "Wikimedia Commons",
+      "creditos": "Matteo di Giovanni / Vecchietta — Public domain (Wikimedia Commons)"
+    }
+  ],
+  "generado_en": "2026-11-22T04:49:59.019584"
+}
