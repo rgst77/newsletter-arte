@@ -1,0 +1,33 @@
+{
+  "nombre": "Luis de Morales",
+  "nacionalidad": "Spanish",
+  "disciplina": "pintura",
+  "siglo": "siglo XVI",
+  "corriente": "Spanish Mannerism",
+  "periodo": "1509-1586",
+  "biografia": "Luis de Morales, known as \"El Divino\" (The Divine), was born around 1509 in Badajoz, Spain, and became the greatest native Mannerist painter of his country during a time of intense religious awakening. Working almost entirely in his hometown, this largely self-taught master created small, deeply moving devotional paintings—especially intimate scenes of the Madonna and Child and the Passion—that were designed to stir private prayer and meditation. His distinctive style blended the precise elegance of the Northern Renaissance with the graceful elongation of Italian Mannerism, all bathed in silvery light that made his figures glow against dark backgrounds. What set Morales apart was his uncanny ability to capture raw human emotion: faces tilted in three-quarter view with tears visible on the cheeks, expressions so psychologically intense that his contemporaries honored him alone with the title \"El Divino.\" His passionate, tear-streaked saints and sorrowful Madonnas spoke directly to the spiritual hunger of Counter-Reformation Spain, making him the voice of his entire region's artistic soul.",
+  "imagenes": [
+    {
+      "titulo_obra": "The Lamentation",
+      "url_imagen": "https://images.metmuseum.org/CRDImages/ep/original/DP370255.jpg",
+      "url_fuente": "https://www.metmuseum.org/art/collection/search/687513",
+      "fuente": "The Met Open Access",
+      "creditos": "Dominio público — The Metropolitan Museum of Art"
+    },
+    {
+      "titulo_obra": "Luis de Morales 001.jpg",
+      "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Luis_de_Morales_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "url_fuente": "https://commons.wikimedia.org/wiki/File:Luis_de_Morales_001.jpg",
+      "fuente": "Wikimedia Commons",
+      "creditos": "Luis de Morales — Public domain (Wikimedia Commons)"
+    },
+    {
+      "titulo_obra": "Casearia sylvestris Sw.",
+      "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-03025686.jpg",
+      "url_fuente": "http://n2t.net/ark:/65665/3db7e4691-74cb-4dde-b3af-3bd649ab0677",
+      "fuente": "Smithsonian Open Access",
+      "creditos": "Dominio publico (CC0) - Smithsonian Institution"
+    }
+  ],
+  "generado_en": "2026-11-25T06:45:42.817602"
+}

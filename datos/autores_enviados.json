@@ -304,5 +304,14 @@
     "siglo": "siglo XV",
     "archivo_html": "salida/15th-century/painting/matteo_di_giovanni.html",
     "fecha_envio": "2026-11-22T04:50:04.558661"
+  },
+  {
+    "nombre": "Luis de Morales",
+    "disciplina": "pintura",
+    "corriente": "Spanish Mannerism",
+    "periodo": "1509-1586",
+    "siglo": "siglo XVI",
+    "archivo_html": "salida/16th-century/painting/luis_de_morales.html",
+    "fecha_envio": "2026-11-25T06:45:47.840864"
   }
 ]
