@@ -1,0 +1,33 @@
+{
+  "nombre": "Willem Claesz Heda",
+  "nacionalidad": "Dutch",
+  "disciplina": "pintura",
+  "siglo": "siglo XVII",
+  "corriente": "Dutch Golden Age",
+  "periodo": "c. 1615–1680",
+  "biografia": "Willem Claesz Heda was a Dutch master of still life painting who spent his entire career in his native city of Haarlem, beginning around 1615. He revolutionized the \"late breakfast\" genre—a specialized form of Dutch still life featuring carefully arranged food, fine glassware, and precious serving vessels—with his innovative monochromatic style and almost photographic realism. Working primarily with restrained palettes of grays and silvers, Heda brought sublime simplicity and order to his compositions, rendering pewter, glass, and metalwork with extraordinary skill that earned him recognition among celebrated contemporary masters. By his mature period in the 1630s and 1640s, he had become one of the principal figures of Dutch Baroque still life painting, influencing both his contemporaries and artists across Europe. His legacy established a lasting tradition in European art, transforming humble breakfast scenes into meditations on beauty, order, and the pleasures of refined living.",
+  "imagenes": [
+    {
+      "titulo_obra": "Still Life with Oysters, a Silver Tazza, and Glassware",
+      "url_imagen": "https://images.metmuseum.org/CRDImages/ep/original/DP120415.jpg",
+      "url_fuente": "https://www.metmuseum.org/art/collection/search/438376",
+      "fuente": "The Met Open Access",
+      "creditos": "Dominio público — The Metropolitan Museum of Art"
+    },
+    {
+      "titulo_obra": "Willem Clasz. Heda - Breakfast Table with Blackberry Pie - Google Art Project.jpg",
+      "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Willem_Clasz._Heda_-_Breakfast_Table_with_Blackberry_Pie_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "url_fuente": "https://commons.wikimedia.org/wiki/File:Willem_Clasz._Heda_-_Breakfast_Table_with_Blackberry_Pie_-_Google_Art_Project.jpg",
+      "fuente": "Wikimedia Commons",
+      "creditos": "Willem Claesz. Heda — Public domain (Wikimedia Commons)"
+    },
+    {
+      "titulo_obra": "Still Life with Gilt Goblet 1635 Willem Claesz Heda.jpg",
+      "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Still_Life_with_Gilt_Goblet_1635_Willem_Claesz_Heda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "url_fuente": "https://commons.wikimedia.org/wiki/File:Still_Life_with_Gilt_Goblet_1635_Willem_Claesz_Heda.jpg",
+      "fuente": "Wikimedia Commons",
+      "creditos": "Willem Claesz. Heda — Public domain (Wikimedia Commons)"
+    }
+  ],
+  "generado_en": "2026-11-29T05:19:39.239187"
+}

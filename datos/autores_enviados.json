@@ -313,5 +313,14 @@
     "siglo": "siglo XVI",
     "archivo_html": "salida/16th-century/painting/luis_de_morales.html",
     "fecha_envio": "2026-11-25T06:45:47.840864"
+  },
+  {
+    "nombre": "Willem Claesz Heda",
+    "disciplina": "pintura",
+    "corriente": "Dutch Golden Age",
+    "periodo": "c. 1615–1680",
+    "siglo": "siglo XVII",
+    "archivo_html": "salida/17th-century/painting/willem_claesz_heda.html",
+    "fecha_envio": "2026-11-29T05:19:44.728696"
   }
 ]
