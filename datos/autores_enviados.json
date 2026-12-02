@@ -322,5 +322,14 @@
     "siglo": "siglo XVII",
     "archivo_html": "salida/17th-century/painting/willem_claesz_heda.html",
     "fecha_envio": "2026-11-29T05:19:44.728696"
+  },
+  {
+    "nombre": "Francesco Guardi",
+    "disciplina": "pintura",
+    "corriente": "Venetian School",
+    "periodo": "1712-1793",
+    "siglo": "siglo XVIII",
+    "archivo_html": "salida/18th-century/painting/francesco_guardi.html",
+    "fecha_envio": "2026-12-02T19:53:13.092928"
   }
 ]

@@ -1,0 +1,33 @@
+{
+  "nombre": "Francesco Guardi",
+  "nacionalidad": "Italian",
+  "disciplina": "pintura",
+  "siglo": "siglo XVIII",
+  "corriente": "Venetian School",
+  "periodo": "1712-1793",
+  "biografia": "Francesco Guardi was an 18th-century Venetian painter who captured the magic of his beloved city through shimmering views that feel alive with light and movement. Born into a noble family of artists in 1712, he started by painting religious works with his brother before discovering his true calling: creating vedute, those captivating scenes of Venice that made viewers feel like they were floating through the city's canals. While he learned from the precise style of Canaletto, Francesco gradually developed his own looser, more spirited brushwork that made Venice look almost dreamlike. Among his most celebrated works were the grand Doge's Feasts series, which celebrated the city's most important ceremonial moments, and his later paintings commemorating royal visits and papal journeys. As one of the last great masters of the classic Venetian school, he painted until his death in 1793, leaving behind a Venice that feels both real and enchanted.",
+  "imagenes": [
+    {
+      "titulo_obra": "The Fenice Theater in Venice (recto); Fragment of a Larger Drawing Representing Part of a Column and a Cornice (verso)",
+      "url_imagen": "https://images.metmuseum.org/CRDImages/dp/original/DP810112.jpg",
+      "url_fuente": "https://www.metmuseum.org/art/collection/search/338941",
+      "fuente": "The Met Open Access",
+      "creditos": "Dominio público — The Metropolitan Museum of Art"
+    },
+    {
+      "titulo_obra": "The Antechamber of the Sala del Maggior Consiglio",
+      "url_imagen": "https://images.metmuseum.org/CRDImages/ep/original/DT4167.jpg",
+      "url_fuente": "https://www.metmuseum.org/art/collection/search/438023",
+      "fuente": "The Met Open Access",
+      "creditos": "Dominio público — The Metropolitan Museum of Art"
+    },
+    {
+      "titulo_obra": "The Grand Canal above the Rialto (recto); A Priest Celebrating Mass and Saint Vincent Ferrer Preaching (verso)",
+      "url_imagen": "https://images.metmuseum.org/CRDImages/dp/original/DP331995.jpg",
+      "url_fuente": "https://www.metmuseum.org/art/collection/search/338923",
+      "fuente": "The Met Open Access",
+      "creditos": "Dominio público — The Metropolitan Museum of Art"
+    }
+  ],
+  "generado_en": "2026-12-02T19:53:08.123192"
+}
