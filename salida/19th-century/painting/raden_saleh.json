@@ -1,0 +1,33 @@
+{
+  "nombre": "Raden Saleh",
+  "nacionalidad": "Indonesian",
+  "disciplina": "pintura",
+  "siglo": "siglo XIX",
+  "corriente": "Romanticism",
+  "periodo": "c. 1811–1880 (active 1829–1880)",
+  "biografia": "Born into Javanese aristocracy in Semarang around 1811, Raden Saleh became Indonesia's first modern artist—a trailblazer who bridged two worlds at a time when such crossings were rare. After his talent caught the eye of Belgian artist A.J. Payen, he traveled to Europe in 1829, studying portraiture and landscape painting while becoming the first indigenous Indonesian admitted to Freemasonry and serving as court painter to European nobility. His most iconic works featured dramatic animal fights, inspired by his study of lions in The Hague, painted in the passionate, emotional style of Romanticism. After 20 years absorbing European artistic traditions, he returned to the Dutch East Indies in 1852, where he continued creating paintings that beautifully wove together Indonesian culture and European artistic techniques. Though he lived between two continents and two worlds, Raden Saleh's legacy stands as a testament to artistic ambition that knows no borders.",
+  "imagenes": [
+    {
+      "titulo_obra": "Raden Saleh - hunt.jpg",
+      "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Raden_Saleh_-_hunt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "url_fuente": "https://commons.wikimedia.org/wiki/File:Raden_Saleh_-_hunt.jpg",
+      "fuente": "Wikimedia Commons",
+      "creditos": "Raden Saleh — Public domain (Wikimedia Commons)"
+    },
+    {
+      "titulo_obra": "Raden Saleh - The Lion hunt (1841).jpg",
+      "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Raden_Saleh_-_The_Lion_hunt_%281841%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "url_fuente": "https://commons.wikimedia.org/wiki/File:Raden_Saleh_-_The_Lion_hunt_(1841).jpg",
+      "fuente": "Wikimedia Commons",
+      "creditos": "Raden Saleh — Public domain (Wikimedia Commons)"
+    },
+    {
+      "titulo_obra": "Raden Sarief Bustaman Saleh - Lion attacking a horse.jpg",
+      "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Raden_Sarief_Bustaman_Saleh_-_Lion_attacking_a_horse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "url_fuente": "https://commons.wikimedia.org/wiki/File:Raden_Sarief_Bustaman_Saleh_-_Lion_attacking_a_horse.jpg",
+      "fuente": "Wikimedia Commons",
+      "creditos": "Raden Saleh — Public domain (Wikimedia Commons)"
+    }
+  ],
+  "generado_en": "2026-12-06T05:34:03.811610"
+}

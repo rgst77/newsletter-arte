@@ -331,5 +331,14 @@
     "siglo": "siglo XVIII",
     "archivo_html": "salida/18th-century/painting/francesco_guardi.html",
     "fecha_envio": "2026-12-02T19:53:13.092928"
+  },
+  {
+    "nombre": "Raden Saleh",
+    "disciplina": "pintura",
+    "corriente": "Romanticism",
+    "periodo": "c. 1811–1880 (active 1829–1880)",
+    "siglo": "siglo XIX",
+    "archivo_html": "salida/19th-century/painting/raden_saleh.html",
+    "fecha_envio": "2026-12-06T05:34:08.661019"
   }
 ]
