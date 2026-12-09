@@ -1,0 +1,33 @@
+{
+  "nombre": "Amrita Sher-Gil",
+  "nacionalidad": "Hungarian-Indian",
+  "disciplina": "pintura",
+  "siglo": "siglo XX",
+  "corriente": "Modernism",
+  "periodo": "1930-1941",
+  "biografia": "Born in Budapest in 1913 to a Sikh aristocratic family, Amrita Sher-Gil became one of modern India's most visionary artists—and did it all before turning 28. After training in Paris in the late 1920s, she returned to India in 1934 with a passionate mission: to paint the lives of ordinary Indians, especially the poor and marginalized, capturing what she called \"silent images of infinite submission and patience.\" Her genius lay in blending European modernist techniques with classical Indian traditions—drawing inspiration from the ancient Ajanta frescoes and Mughal miniatures to create something entirely her own. Though her life ended tragically in Lahore in 1941, her paintings of rural life, women's experiences, and social realities left an indelible mark on Indian art, making her a pioneering female voice in modernism whose work still speaks powerfully today.",
+  "imagenes": [
+    {
+      "titulo_obra": "Young Girls.jpg",
+      "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Young_Girls.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "url_fuente": "https://commons.wikimedia.org/wiki/File:Young_Girls.jpg",
+      "fuente": "Wikimedia Commons",
+      "creditos": "Amrita Sher-Gil — Public domain (Wikimedia Commons)"
+    },
+    {
+      "titulo_obra": "Amrita Sher-Gil Group of Three Girls.jpg",
+      "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Amrita_Sher-Gil_Group_of_Three_Girls.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "url_fuente": "https://commons.wikimedia.org/wiki/File:Amrita_Sher-Gil_Group_of_Three_Girls.jpg",
+      "fuente": "Wikimedia Commons",
+      "creditos": "Amrita Sher-Gil — Public domain (Wikimedia Commons)"
+    },
+    {
+      "titulo_obra": "Amrita Sger-Gil Bride's Toilet.jpg",
+      "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Amrita_Sger-Gil_Bride%27s_Toilet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "url_fuente": "https://commons.wikimedia.org/wiki/File:Amrita_Sger-Gil_Bride's_Toilet.jpg",
+      "fuente": "Wikimedia Commons",
+      "creditos": "Amrita Sher-Gil — Public domain (Wikimedia Commons)"
+    }
+  ],
+  "generado_en": "2026-12-09T09:19:15.596299"
+}

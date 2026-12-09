@@ -340,5 +340,14 @@
     "siglo": "siglo XIX",
     "archivo_html": "salida/19th-century/painting/raden_saleh.html",
     "fecha_envio": "2026-12-06T05:34:08.661019"
+  },
+  {
+    "nombre": "Amrita Sher-Gil",
+    "disciplina": "pintura",
+    "corriente": "Modernism",
+    "periodo": "1930-1941",
+    "siglo": "siglo XX",
+    "archivo_html": "salida/20th-century/painting/amrita_sher-gil.html",
+    "fecha_envio": "2026-12-09T09:19:20.101406"
   }
 ]
