@@ -349,5 +349,14 @@
     "siglo": "siglo XX",
     "archivo_html": "salida/20th-century/painting/amrita_sher-gil.html",
     "fecha_envio": "2026-12-09T09:19:20.101406"
+  },
+  {
+    "nombre": "Rachel Whiteread",
+    "disciplina": "escultura",
+    "corriente": "Conceptual Art",
+    "periodo": "1987–present",
+    "siglo": "siglo XXI",
+    "archivo_html": "salida/21st-century/sculpture/rachel_whiteread.html",
+    "fecha_envio": "2026-12-12T13:30:33.607760"
   }
 ]

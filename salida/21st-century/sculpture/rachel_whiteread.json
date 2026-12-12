@@ -1,0 +1,19 @@
+{
+  "nombre": "Rachel Whiteread",
+  "nacionalidad": "British",
+  "disciplina": "escultura",
+  "siglo": "siglo XXI",
+  "corriente": "Conceptual Art",
+  "periodo": "1987–present",
+  "biografia": "Rachel Whiteread is a British sculptor who turned the invisible into art—literally casting the empty spaces inside and around everyday objects to reveal their hidden beauty and meaning. Born in 1963 and trained under influential artist Phyllida Barlow at the Slade School of Art, she burst onto the contemporary art scene in the late 1980s with a radical new vision that made absence itself the subject of sculpture. Her groundbreaking work House won her the Turner Prize in 1993, making her the first woman to claim this prestigious award, and she became a leading figure of the Young British Artists movement. Working from a former synagogue in east London, Whiteread creates monumental cast sculptures that speak to memory, loss, and the quiet poetry hidden in ordinary domestic spaces, transforming them into striking monuments that feel both deeply personal and universally moving.",
+  "imagenes": [
+    {
+      "titulo_obra": "APR20 Rachel Whiteread.png",
+      "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/b/be/APR20_Rachel_Whiteread.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "url_fuente": "https://commons.wikimedia.org/wiki/File:APR20_Rachel_Whiteread.png",
+      "fuente": "Wikimedia Commons",
+      "creditos": "Victuallers, Christian Zürn, and the authors of en:Rachel Whiteread — CC BY-SA 3.0 (Wikimedia Commons)"
+    }
+  ],
+  "generado_en": "2026-12-12T13:30:29.311506"
+}
