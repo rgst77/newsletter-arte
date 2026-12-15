@@ -1,0 +1,33 @@
+{
+  "nombre": "Lluís Dalmau",
+  "nacionalidad": "Spanish (Valencian)",
+  "disciplina": "pintura",
+  "siglo": "siglo XV",
+  "corriente": "Hispano-Flemish",
+  "periodo": "1428-1460",
+  "biografia": "Lluís Dalmau (ca. 1400–1460) was a Spanish painter from Valencia who became one of the most influential artists in 15th-century Catalonia. Sent to Flanders in 1431 by King Alfonso V to master the revolutionary realist techniques of Northern European masters, he studied the groundbreaking work of Jan van Eyck and even copied the famous \"Adoration of the Lamb\"—work so impressive it was placed in a cathedral in Ghent. Returning to Barcelona in 1433, Dalmau became the royal painter for the Crown of Aragon and created a stunning fusion of Flemish precision with Spanish Gothic traditions, fundamentally shaping what became known as the Hispano-Flemish movement. His masterpiece, the Virgin of the Consellers altarpiece (1443–1445), painted for Barcelona's City Hall, remains a stunning testament to his ability to bridge two great artistic worlds. Until his death around 1460, Dalmau continued to receive major commissions, cementing his legacy as the artist who brought the North European Renaissance to Catalonia.",
+  "imagenes": [
+    {
+      "titulo_obra": "Lluís Dalmau - Virgin of the «Consellers» - Google Art Project.jpg",
+      "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Llu%C3%ADs_Dalmau_-_Virgin_of_the_%C2%ABConsellers%C2%BB_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "url_fuente": "https://commons.wikimedia.org/wiki/File:Lluís_Dalmau_-_Virgin_of_the_«Consellers»_-_Google_Art_Project.jpg",
+      "fuente": "Wikimedia Commons",
+      "creditos": "Lluís Dalmau — Public domain (Wikimedia Commons)"
+    },
+    {
+      "titulo_obra": "Dalmau Mare de Deu dels Consellers.jpg",
+      "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Dalmau_Mare_de_Deu_dels_Consellers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "url_fuente": "https://commons.wikimedia.org/wiki/File:Dalmau_Mare_de_Deu_dels_Consellers.jpg",
+      "fuente": "Wikimedia Commons",
+      "creditos": "Lluís Dalmau — Public domain (Wikimedia Commons)"
+    },
+    {
+      "titulo_obra": "Lluís Dalmau sant Baldiri 1339.JPG",
+      "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/1/13/Llu%C3%ADs_Dalmau_sant_Baldiri_1339.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "url_fuente": "https://commons.wikimedia.org/wiki/File:Lluís_Dalmau_sant_Baldiri_1339.JPG",
+      "fuente": "Wikimedia Commons",
+      "creditos": "Lluís Dalmau. Scanned by: amadalvarez — Public domain (Wikimedia Commons)"
+    }
+  ],
+  "generado_en": "2026-12-15T18:04:27.394528"
+}
