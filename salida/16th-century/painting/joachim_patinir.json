@@ -1,0 +1,33 @@
+{
+  "nombre": "Joachim Patinir",
+  "nacionalidad": "Flemish (from present-day Belgium, specifically Wallonia)",
+  "disciplina": "pintura",
+  "siglo": "siglo XVI",
+  "corriente": "Flemish Renaissance landscape painting",
+  "periodo": "c. 1480-1524 (active 1515-1524)",
+  "biografia": "Joachim Patinir (c. 1480–1524) was a Flemish Renaissance painter who did something revolutionary: he decided that landscapes weren't just pretty backdrops for stories—they could be the star of the show. Born in present-day Belgium, he moved to Antwerp and became the first Netherlandish painter to call himself primarily a landscape artist, inventing the distinctive \"world landscape\" style that influenced Renaissance art across Europe. His work was so distinctive that even the great Albrecht Dürer praised him as \"the good landscape painter,\" effectively creating a new word in German for artists who specialized in landscapes. Though he only signed five paintings before his death in 1524, Patinir's bold vision of vast, panoramic scenery—full of winding paths, distant horizons, and imaginative terrain—changed how artists saw the natural world and helped landscape painting become an art form in its own right.",
+  "imagenes": [
+    {
+      "titulo_obra": "Joachim Patinir (c.1480-before 1524) (studio of) - Landscape with the Rest on the Flight into Egypt - NG3115 - National Gallery.jpg",
+      "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/2/25/Joachim_Patinir_%28c.1480-before_1524%29_%28studio_of%29_-_Landscape_with_the_Rest_on_the_Flight_into_Egypt_-_NG3115_-_National_Gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "url_fuente": "https://commons.wikimedia.org/wiki/File:Joachim_Patinir_(c.1480-before_1524)_(studio_of)_-_Landscape_with_the_Rest_on_the_Flight_into_Egypt_-_NG3115_-_National_Gallery.jpg",
+      "fuente": "Wikimedia Commons",
+      "creditos": "Follower of Joachim Patinir — Public domain (Wikimedia Commons)"
+    },
+    {
+      "titulo_obra": "The Penitence of Saint Jerome",
+      "url_imagen": "https://images.metmuseum.org/CRDImages/ep/original/DT5549.jpg",
+      "url_fuente": "https://www.metmuseum.org/art/collection/search/437261",
+      "fuente": "The Met Open Access",
+      "creditos": "Dominio público — The Metropolitan Museum of Art"
+    },
+    {
+      "titulo_obra": "Bemberg Fondation Toulouse- saint Jérôme - Joachim Patinir Inv.1101.jpg",
+      "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/9/96/Bemberg_Fondation_Toulouse-_saint_J%C3%A9r%C3%B4me_-_Joachim_Patinir_Inv.1101.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "url_fuente": "https://commons.wikimedia.org/wiki/File:Bemberg_Fondation_Toulouse-_saint_Jérôme_-_Joachim_Patinir_Inv.1101.jpg",
+      "fuente": "Wikimedia Commons",
+      "creditos": "Didier Descouens — Public domain (Wikimedia Commons)"
+    }
+  ],
+  "generado_en": "2026-12-19T03:42:05.841197"
+}

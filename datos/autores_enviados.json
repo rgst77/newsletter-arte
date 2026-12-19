@@ -367,5 +367,14 @@
     "siglo": "siglo XV",
     "archivo_html": "salida/15th-century/painting/lluís_dalmau.html",
     "fecha_envio": "2026-12-15T18:04:31.375432"
+  },
+  {
+    "nombre": "Joachim Patinir",
+    "disciplina": "pintura",
+    "corriente": "Flemish Renaissance landscape painting",
+    "periodo": "c. 1480-1524 (active 1515-1524)",
+    "siglo": "siglo XVI",
+    "archivo_html": "salida/16th-century/painting/joachim_patinir.html",
+    "fecha_envio": "2026-12-19T03:42:10.788617"
   }
 ]
