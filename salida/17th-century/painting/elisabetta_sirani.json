@@ -1,0 +1,33 @@
+{
+  "nombre": "Elisabetta Sirani",
+  "nacionalidad": "Italian",
+  "disciplina": "pintura",
+  "siglo": "siglo XVII",
+  "corriente": "Baroque",
+  "periodo": "1638-1665",
+  "biografia": "Born in Bologna in 1638, Elisabetta Sirani became one of the most remarkable painters of the Baroque era—and she barely had time to prove it. Trained in her father's workshop from childhood, she took over the family business at just 16 when he became ill, transforming herself into the household's breadwinner and quickly earning a reputation that would eclipse his own. At 19, she completed \"The Baptism of Christ,\" a monumental altarpiece that remains the largest known work painted by a woman in the early modern period, silencing critics who doubted she could create such masterpieces herself. With her rapid technique, bold compositions, and professional dedication, Sirani became a trailblazer who not only achieved artistic success but also founded an academy to mentor other women artists. Tragically, she died at just 27, leaving behind nearly 70 works that proved her brilliance was no accident—it was the real thing.",
+  "imagenes": [
+    {
+      "titulo_obra": "Allegory of Painting Sirani.jpg",
+      "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Allegory_of_Painting_Sirani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "url_fuente": "https://commons.wikimedia.org/wiki/File:Allegory_of_Painting_Sirani.jpg",
+      "fuente": "Wikimedia Commons",
+      "creditos": "Elisabetta Sirani — Public domain (Wikimedia Commons)"
+    },
+    {
+      "titulo_obra": "Greeting card",
+      "url_imagen": "https://ids.si.edu/ids/deliveryService?id=CHSDM-30DF083271B72-000001",
+      "url_fuente": "https://collection.cooperhewitt.org/view/objects/asitem/id/119021",
+      "fuente": "Smithsonian Open Access",
+      "creditos": "Dominio publico (CC0) - Gift of the Estate of Mrs. Lathrop Colgate Harper"
+    },
+    {
+      "titulo_obra": "Catafalque of the Bolognese Artist Elisabetta Sirani (1638-1665)",
+      "url_imagen": "https://ids.si.edu/ids/download?id=CHSDM-1938-88-2503MattFlynn.jpg",
+      "url_fuente": "https://collection.cooperhewitt.org/view/objects/asitem/id/62902",
+      "fuente": "Smithsonian Open Access",
+      "creditos": "Dominio publico (CC0) - Museum purchase through gift of various donors and from Eleanor G. Hewitt Fund"
+    }
+  ],
+  "generado_en": "2026-12-22T05:21:47.809405"
+}
