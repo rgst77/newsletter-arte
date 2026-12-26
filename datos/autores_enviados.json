@@ -385,5 +385,14 @@
     "siglo": "siglo XVII",
     "archivo_html": "salida/17th-century/painting/elisabetta_sirani.html",
     "fecha_envio": "2026-12-22T05:21:53.852868"
+  },
+  {
+    "nombre": "Miguel Cabrera",
+    "disciplina": "pintura",
+    "corriente": "Baroque",
+    "periodo": "1710-1768",
+    "siglo": "siglo XVIII",
+    "archivo_html": "salida/18th-century/painting/miguel_cabrera.html",
+    "fecha_envio": "2026-12-26T04:24:07.218208"
   }
 ]
