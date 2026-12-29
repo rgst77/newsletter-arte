@@ -1,0 +1,33 @@
+{
+  "nombre": "Juan Luna",
+  "nacionalidad": "Filipino",
+  "disciplina": "pintura",
+  "siglo": "siglo XIX",
+  "corriente": "Academic Art, Romanticism, Neoclassicism, Realism",
+  "periodo": "1875-1899",
+  "biografia": "Juan Luna was a trailblazing Filipino painter and sculptor who proved to the world that talent knows no borders—winning a gold medal at Madrid's prestigious 1884 Exposition of Fine Arts when he was just 27 years old, a stunning achievement that electrified the Filipino Propaganda Movement. Born in Ilocos Norte in 1857 and trained at the prestigious Escuela de Bellas Artes de San Fernando in Madrid, Luna mastered the grand historical and literary scenes that defined European academic art, often weaving bold political commentary into his allegorical compositions. After establishing himself as an artist in Madrid, he moved to Paris and became equally renowned there, painting monumental works inspired by classical themes and theatrical drama. Beyond his canvas, Luna was a passionate political activist who fought for Philippine independence, even representing his country at the historic 1898 Treaty of Paris. His legacy stands as a bridge between Europe and the Philippines—a reminder that artistic genius and revolutionary spirit can flourish in the same person.",
+  "imagenes": [
+    {
+      "titulo_obra": "Juan Luna Spoliarium.jpg",
+      "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Juan_Luna_Spoliarium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "url_fuente": "https://commons.wikimedia.org/wiki/File:Juan_Luna_Spoliarium.jpg",
+      "fuente": "Wikimedia Commons",
+      "creditos": "Juan Luna — Public domain (Wikimedia Commons)"
+    },
+    {
+      "titulo_obra": "Hasseltia floribunda Kunth",
+      "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-01274992.jpg",
+      "url_fuente": "http://n2t.net/ark:/65665/3fe16b502-40a8-45ad-b819-8bacde313947",
+      "fuente": "Smithsonian Open Access",
+      "creditos": "Dominio publico (CC0) - Smithsonian Institution"
+    },
+    {
+      "titulo_obra": "Acidoton nicaraguensis (Hemsl.) G.L. Webster",
+      "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-04174985.jpg",
+      "url_fuente": "http://n2t.net/ark:/65665/37d9b737b-43d5-4d7f-8e6b-c34b088db261",
+      "fuente": "Smithsonian Open Access",
+      "creditos": "Dominio publico (CC0) - Smithsonian Institution"
+    }
+  ],
+  "generado_en": "2026-12-29T05:45:14.061287"
+}

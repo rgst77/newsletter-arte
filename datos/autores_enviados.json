@@ -394,5 +394,14 @@
     "siglo": "siglo XVIII",
     "archivo_html": "salida/18th-century/painting/miguel_cabrera.html",
     "fecha_envio": "2026-12-26T04:24:07.218208"
+  },
+  {
+    "nombre": "Juan Luna",
+    "disciplina": "pintura",
+    "corriente": "Academic Art, Romanticism, Neoclassicism, Realism",
+    "periodo": "1875-1899",
+    "siglo": "siglo XIX",
+    "archivo_html": "salida/19th-century/painting/juan_luna.html",
+    "fecha_envio": "2026-12-29T05:45:19.328209"
   }
 ]
