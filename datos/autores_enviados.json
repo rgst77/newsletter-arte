@@ -403,5 +403,14 @@
     "siglo": "siglo XIX",
     "archivo_html": "salida/19th-century/painting/juan_luna.html",
     "fecha_envio": "2026-12-29T05:45:19.328209"
+  },
+  {
+    "nombre": "Irma Stern",
+    "disciplina": "pintura",
+    "corriente": "German Expressionism",
+    "periodo": "1919-1966",
+    "siglo": "siglo XX",
+    "archivo_html": "salida/20th-century/painting/irma_stern.html",
+    "fecha_envio": "2027-01-02T04:41:06.774229"
   }
 ]

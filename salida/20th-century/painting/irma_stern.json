@@ -1,0 +1,26 @@
+{
+  "nombre": "Irma Stern",
+  "nacionalidad": "South African",
+  "disciplina": "pintura",
+  "siglo": "siglo XX",
+  "corriente": "German Expressionism",
+  "periodo": "1919-1966",
+  "biografia": "Irma Stern was a trailblazing German-Jewish artist born in South Africa who trained under German Expressionist masters in Weimar before returning to Cape Town in 1920. Though initially condemned by critics who found her bold, colorful work \"immoral,\" she persisted and eventually became South Africa's most celebrated modernist painter. Her travels across Africa, the Orient, and Europe—to places like Senegal, Zanzibar, and Israel—fueled her distinctive style of vibrant, expressive portraits and still lifes that captured the faces and landscapes she encountered. Over her lifetime, Stern held nearly a hundred solo exhibitions and created work renowned for its intense colors, energetic brushstrokes, and intimate human detail. Today, her legacy lives on at the Irma Stern Museum in Cape Town, housed in her former home and a testament to an artist who refused to be silenced.",
+  "imagenes": [
+    {
+      "titulo_obra": "Arabier Irma Stern.jpg",
+      "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/9/91/Arabier_Irma_Stern.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "url_fuente": "https://commons.wikimedia.org/wiki/File:Arabier_Irma_Stern.jpg",
+      "fuente": "Wikimedia Commons",
+      "creditos": "af:Irma Stern — Public domain (Wikimedia Commons)"
+    },
+    {
+      "titulo_obra": "Town Crier Card Index - DPLA - 60b9d3a65a1e6ac6b4d4a128fcad911b.jpg",
+      "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Town_Crier_Card_Index_-_DPLA_-_60b9d3a65a1e6ac6b4d4a128fcad911b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "url_fuente": "https://commons.wikimedia.org/wiki/File:Town_Crier_Card_Index_-_DPLA_-_60b9d3a65a1e6ac6b4d4a128fcad911b.jpg",
+      "fuente": "Wikimedia Commons",
+      "creditos": "Seattle Public Library — Public domain (Wikimedia Commons)"
+    }
+  ],
+  "generado_en": "2027-01-02T04:41:02.644895"
+}
